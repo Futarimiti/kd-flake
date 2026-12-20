@@ -17,7 +17,7 @@
         { pkgs, ... }:
         {
           packages.default = pkgs.callPackage ./kd.nix {
-            version = "0.0.14";
+            version = "dev";
             src = kd;
           };
         };

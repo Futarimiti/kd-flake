@@ -10,7 +10,7 @@
 buildGoModule {
   inherit pname version src;
 
-  vendorHash = "sha256-bFKc5VCE3u9xQ8OhOkoIDU4imfXPdrorJw20KgE6xN0=";
+  vendorHash = "sha256-H9Z+yD/NaTPLh7QpAcv42g2tOyPyzpJrMlp/63paA2g=";
 
   ldflags = [ "-s" ];
 
